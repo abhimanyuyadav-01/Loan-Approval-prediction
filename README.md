@@ -1,4 +1,4 @@
-# Project 7: Loan Approval Prediction
+ Loan Approval Prediction
 
 **Difficulty:** Intermediate &nbsp;|&nbsp; **Model:** Logistic Regression &nbsp;|&nbsp; **Dataset:** [Loan Prediction Dataset — Kaggle (altruistdelhite04)](https://www.kaggle.com/datasets/altruistdelhite04/loan-prediction-problem-dataset)
 
